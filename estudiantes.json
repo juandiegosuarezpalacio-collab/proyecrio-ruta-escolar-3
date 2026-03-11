@@ -1,0 +1,44 @@
+[
+  {
+    "id": "b1-1",
+    "nombre": "Juan Pablo",
+    "acudiente": "Mama",
+    "telefono": "3225940033",
+    "barrio": "El Turbai",
+    "ruta": "Bachillerato - Parte 1",
+    "orden": 1,
+    "lat": 4.5660,
+    "lng": -75.7510
+  },
+  {
+    "id": "b1-2",
+    "nombre": "Nicolás Bedoya",
+    "acudiente": "Mama",
+    "telefono": "3128840559",
+    "barrio": "El Turbai",
+    "ruta": "Bachillerato - Parte 1",
+    "orden": 2,
+    "lat": 4.5664,
+    "lng": -75.7514
+  },
+  {
+    "id": "b1-3",
+    "nombre": "Dilan Gañán",
+    "acudiente": "Abuela Teresa",
+    "telefono": "3206342481",
+    "barrio": "El Turbai",
+    "ruta": "Bachillerato - Parte 1",
+    "orden": 3,
+    "lat": 4.5668,
+    "lng": -75.7518
+  },
+  {
+    "id": "test-1",
+    "nombre": "Prueba WhatsApp",
+    "acudiente": "Número de prueba",
+    "telefono": "3154137032",
+    "barrio": "Centro",
+    "ruta": "Bachillerato - Parte 1",
+    "orden": 99
+  }
+]
